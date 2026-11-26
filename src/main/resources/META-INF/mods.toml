@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="firstzombifaurus"
+version="1.1.0"
+displayName="El Primer Zombifaurus"
+description='''Incursiones del primer Zombifaurus: sale de debajo de la tierra a 150+ bloques, rompe lo que tiene delante, escupe acido y tiene barra de jefe. Requiere Prehistoric Exploration.'''
+
+[[dependencies.firstzombifaurus]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.firstzombifaurus]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.firstzombifaurus]]
+modId="prehistoricexploration"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
